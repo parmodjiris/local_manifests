@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device / Kernel / Vendor / Hardware / Dolby -->
+  <project path="device/motorola/mumba" name="parmodjiris/device_motorola_mumba" remote="github" revision="celerity" />
+  <project path="device/motorola/mumba-kernel" name="parmodjiris/device_motorola_mumba-kernel" remote="github" revision="celerity" clone-depth="1" />
+  <project path="vendor/motorola/mumba" name="parmodjiris/vendor_motorola_mumba" remote="github" revision="celerity" clone-depth="1" />
+  <project path="hardware/motorola" name="parmodjiris/hardware_motorola" remote="github" revision="celerity" />
+  <project path="hardware/dolby" name="parmodjiris/hardware_dolby" remote="github" revision="celerity" />
+
+  <!-- Modified PenguinOS / AOSPA Platform & QTI Repos -->
+  <remove-project name="Project-PenguinOS/frameworks_base" />
+  <project path="frameworks/base" name="parmodjiris/frameworks_base" remote="github" revision="celerity" clone-depth="1" />
+
+  <remove-project name="Project-PenguinOS/android_frameworks_native" />
+  <project path="frameworks/native" name="parmodjiris/android_frameworks_native" remote="github" revision="celerity" clone-depth="1" />
+
+  <remove-project name="Project-PenguinOS/system_core" />
+  <project path="system/core" name="parmodjiris/system_core" remote="github" revision="celerity" clone-depth="1" />
+
+  <remove-project name="AOSPA/android_system_qcom" />
+  <project path="vendor/qcom/opensource/softap" name="parmodjiris/android_system_qcom" remote="github" revision="celerity" clone-depth="1" />
+</manifest>
