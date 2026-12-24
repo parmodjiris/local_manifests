@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="parmodjiris" fetch="https://github.com/parmodjiris/" />
+
+  <!-- Device Trees -->
+  <project path="device/motorola/mumba" name="device_motorola_mumba" remote="parmodjiris" revision="Evo-qpr2" />
+  <project path="device/motorola/sm6450-common" name="device_motorola_sm6450-common" remote="parmodjiris" revision="Evo-qpr2" />
+
+  <!-- Kernel Trees -->
+  <project path="kernel/motorola/sm6450" name="kernel_motorola_sm6450" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+  <project path="kernel/motorola/sm6450-devicetrees" name="kernel_motorola_sm6450-devicetrees" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+  <project path="kernel/motorola/sm6450-modules" name="kernel_motorola_sm6450-modules" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+
+  <!-- Vendor Trees -->
+  <project path="vendor/motorola/mumba" name="vendor_motorola_mumba" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+  <project path="vendor/motorola/mumba-motcamera" name="vendor_motorola_mumba-motcamera" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+  <project path="vendor/motorola/sm6450-common" name="vendor_motorola_sm6450-common" remote="parmodjiris" revision="Evo-qpr2" clone-depth="1" />
+
+  <!-- Hardware & Extras -->
+  <project path="hardware/motorola" name="hardware_motorola" remote="parmodjiris" revision="Evo-qpr2" />
+  <project path="hardware/dolby" name="hardware_dolby" remote="parmodjiris" revision="rr-17-dolby" />
+  <project path="packages/apps/GameBar" name="packages_apps_GameBar" remote="parmodjiris" revision="rr-17" />
+</manifest>
